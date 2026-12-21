@@ -246,3 +246,20 @@ header:not(.scrolled) .burger span{background:var(--ink)}
 @media(max-width:900px){.logo{font-size:24px}}
 @media(max-width:900px){.steps{grid-template-columns:1fr!important}}
 .mediaband{max-width:100vw}
+/* audit v8: process numbers contrast + sticky WhatsApp + faq on black */
+.step .no,.row .no{color:var(--blood);font-weight:700}
+.panel .no{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.65)}
+.slide small{color:#EFE7D8;text-shadow:0 1px 10px rgba(0,0,0,.8)}
+.black .illus{color:#D8C9AE}
+.acc details{border-top:1px solid var(--line);padding:20px 0}
+.acc summary{font-family:Oswald;text-transform:uppercase;letter-spacing:.04em;font-size:20px;cursor:pointer;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";float:right;color:var(--blood);font-size:24px;line-height:1}
+.acc details[open] summary::after{content:"–"}
+.acc p{margin-top:12px;max-width:640px;opacity:.88}
+.black .acc details{border-top-color:rgba(239,231,216,.28)}
+.black .acc summary::after{color:var(--blood-bright)}
+.sticky-wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;background:var(--blood);color:#EFE7D8;font-family:Oswald;text-transform:uppercase;letter-spacing:.08em;font-size:14px;padding:14px 22px;border-radius:999px;border:1px solid rgba(239,231,216,.35);box-shadow:0 12px 32px rgba(20,16,12,.35)}
+.sticky-wa:hover{background:#7E1019}
+.tile .caps,.tile small,.tile .script{text-shadow:0 2px 14px rgba(0,0,0,.85)}
+.tile small{color:#F3E9D2}
